@@ -120,7 +120,7 @@ Check out these projects already embracing the monochromatic revolution:
 
 Amit's portfolio showcasing UI/UX design, hardware consulting, and flow artistry. Minimal and focused, just like its creator's attention span.
 
-### [sm0.dev](https://www.sm0.dev/)
+### [sm0l.dev](https://www.sm0l.dev/)
 
 Shreshth's corner of the internet-web development, visualizations, and philosophical musings, all without the distraction of color.
 
